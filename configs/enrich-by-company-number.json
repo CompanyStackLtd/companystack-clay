@@ -1,0 +1,32 @@
+{
+  "name": "enrich-by-company-number",
+  "plan": "free",
+  "method": "GET",
+  "url": "https://api.companystack.co.uk/company/{/Company Number}",
+  "query": {},
+  "fields": {
+    "Registered Name": "company_name",
+    "Status": "company_status",
+    "Company Type": "company_type",
+    "Incorporated": "date_of_creation",
+    "Registered Office": "registered_office_address",
+    "SIC Code": "sic_codes[0].code",
+    "SIC Description": "sic_codes[0].description",
+    "Accounts Next Due": "accounts.next_due",
+    "Accounts Overdue": "accounts.overdue",
+    "Last Accounts Made Up To": "accounts.last_made_up_to",
+    "Confirmation Statement Overdue": "confirmation_statement.overdue",
+    "Outstanding Charges": "mortgages.outstanding_count",
+    "Data As At": "data_freshness.as_at",
+    "Website": "website.url",
+    "Website Domain": "website.domain"
+  },
+  "headers": {
+    "X-Api-Key": "{{your CompanyStack API key, stored as a Clay HTTP API (Headers) account}}"
+  },
+  "rate_limit_by_plan": {
+    "free": "1 request per 2000 ms",
+    "starter": "1 request per 1000 ms",
+    "business": "3 requests per 1000 ms"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "find-company-by-name",
+  "plan": "free",
+  "method": "GET",
+  "url": "https://api.companystack.co.uk/company/search",
+  "query": {
+    "q": "/Company Name",
+    "status": "active",
+    "limit": "1"
+  },
+  "fields": {
+    "Company Number": "results[0].company_number",
+    "Registered Name": "results[0].company_name",
+    "Status": "results[0].company_status",
+    "Incorporated": "results[0].date_of_creation",
+    "Registered Office": "results[0].registered_office_address",
+    "Matches found": "total"
+  },
+  "headers": {
+    "X-Api-Key": "{{your CompanyStack API key, stored as a Clay HTTP API (Headers) account}}"
+  },
+  "rate_limit_by_plan": {
+    "free": "1 request per 2000 ms",
+    "starter": "1 request per 1000 ms",
+    "business": "3 requests per 1000 ms"
+  }
+}

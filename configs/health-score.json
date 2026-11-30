@@ -1,0 +1,22 @@
+{
+  "name": "health-score",
+  "plan": "starter (Free: 100 a day, shared with filed accounts)",
+  "method": "GET",
+  "url": "https://api.companystack.co.uk/intelligence/health/{/Company Number}",
+  "query": {},
+  "fields": {
+    "Health Score": "overall_score",
+    "Health Grade": "grade",
+    "Risk Level": "risk_level",
+    "Red Flags": "red_flags",
+    "Positive Signals": "positive_signals"
+  },
+  "headers": {
+    "X-Api-Key": "{{your CompanyStack API key, stored as a Clay HTTP API (Headers) account}}"
+  },
+  "rate_limit_by_plan": {
+    "free": "1 request per 2000 ms",
+    "starter": "1 request per 1000 ms",
+    "business": "3 requests per 1000 ms"
+  }
+}
