@@ -77,7 +77,7 @@ A company can have up to four SIC codes; `sic_codes` is the full list. Numbers m
 
 `active_count` counts current appointments (directors, secretaries and LLP members), not distinct people.
 
-## Recipe 4: Latest filed accounts figures (Starter plan and above; 100 a day on Free)
+## Recipe 4: Latest filed accounts figures (Starter plan and above; 10 a day on Free)
 
 - **URL:** `https://api.companystack.co.uk/accounts//Company Number`
 - **Query parameters:** `limit` = `1`
@@ -96,7 +96,7 @@ A company can have up to four SIC codes; `sic_codes` is the full list. Numbers m
 
 Most small UK companies file without a profit and loss account, so turnover and profit are often empty. The figures are read by software from the accounts each company filed and are shown as filed; CompanyStack does not audit or check them.
 
-## Recipe 5: Health Score (Starter plan and above; shares the 100 a day on Free)
+## Recipe 5: Health Score (Starter plan and above; shares the 10 a day on Free)
 
 - **URL:** `https://api.companystack.co.uk/intelligence/health//Company Number`
 
