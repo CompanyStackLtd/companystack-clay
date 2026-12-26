@@ -1,6 +1,8 @@
-# CompanyStack in Clay
+# Companies House data in Clay, with the CompanyStack API
 
-Ready-to-use HTTP API settings for adding UK company data to a Clay table from the [CompanyStack API](https://companystack.co.uk/docs): find a UK company by name, then enrich it by company number with status, incorporation date, SIC codes, registered office, officer count, latest filed accounts figures and the CompanyStack Health Score.
+Ready-to-use HTTP API settings for adding UK company data to a Clay table from the [CompanyStack API](https://companystack.co.uk/docs) (CoIntel™ by CompanyStack): find a UK company by name, then enrich it by company number with status, incorporation date, SIC codes, registered office, officer count, latest filed accounts figures and the CompanyStack Health Score.
+
+**Who uses it.** Sales and revenue teams with UK accounts or leads in a Clay table who want the company behind each row: its company number, status, industry code, registered office, the size shown in its filed accounts and a health score, for scoring, routing and writing to a CRM.
 
 CompanyStack is not a native Clay integration. You use Clay's **HTTP API** enrichment with your own CompanyStack API key, so Clay charges its usual actions and no Clay data credits for these calls. Clay lists the HTTP API column on its Growth plan and above (see [clay.com/pricing](https://www.clay.com/pricing)).
 
@@ -124,6 +126,14 @@ If your plan does not include an endpoint, prepaid CompanyStack credits can pay 
 ## Machine-readable settings
 
 The [`configs/`](configs) folder holds each recipe as JSON (method, URL, query, header and field paths), for anyone setting Clay up from a script or keeping settings in version control.
+
+## Other ways to use the same data
+
+- In code: the [Python client](https://github.com/CompanyStackLtd/companystack-python) and the [JavaScript and TypeScript client](https://github.com/CompanyStackLtd/companystack-js) cover the whole API, including figures from filed accounts, health scores, KYB checks and the register change feed.
+- In an assistant: the [MCP server](https://github.com/CompanyStackLtd/companystack-mcp) for Claude, Cursor and other MCP clients.
+- In an agent framework: [LangChain tools](https://github.com/CompanyStackLtd/langchain-companystack), [CrewAI tools](https://github.com/CompanyStackLtd/crewai-companystack) and a [Composio toolkit](https://github.com/CompanyStackLtd/composio-companystack).
+- Without code: [n8n nodes](https://github.com/CompanyStackLtd/n8n-nodes-companystack) and Clay recipes (this repository).
+- How this differs from the Companies House API: [the comparison](https://companystack.co.uk/compare/companies-house).
 
 ## About the data
 
